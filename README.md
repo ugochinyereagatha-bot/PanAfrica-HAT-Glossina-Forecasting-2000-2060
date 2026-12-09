@@ -24,12 +24,8 @@ In this study, I:
 ```text
 PanAfrica-HAT-Glossina-Forecasting-2000-2060/
 ├── R/
-│   ├── 01_Rscript PanAfrica_HAT_Complete_Pipeline.R     # WHO GHO (NTD_4, NTD_5) & NASA POWER extraction
-│   ├── 02_compute_gtsi_and_bivariate_gam.R    # Mechanistic GTSI index & tensor-product GAM
-│   ├── 03_counterfactual_attribution.R        # Stationary-climate counterfactual GAM attribution
-│   ├── 04_forecast_benchmark_taylor.R         # 2017–2024 OOS validation & polar Taylor diagram
-│   └── 05_cmip6_projections_priority_atlas.R  # SSP1-2.6 / SSP2-4.5 / SSP5-8.5 & Priority Index
-├── data/
+│   ├── 01__Rscript PanAfrica_HAT_Complete_Pipeline.R
+
 │   ├── HAT_SubSaharanAfrica_Panel_2000_2024.csv
 │   └── HAT_CMIP6_Projections_2021_2060.csv
 ├── PanAfrica_HAT_Novel_Outputs/
@@ -91,7 +87,8 @@ Rscript R/05_cmip6_projections_priority_atlas.R
 
 If you use this code, dataset, or the *Glossina* Thermal–Riparian Suitability Index (`GTSI`) in your research, please cite:
 
-> Okafor UA. *Glossina* tsetse thermal contraction, highland refugia expansion, and multi-model forecasting of Human African Trypanosomiasis across Sub-Saharan Africa (2000–2060). 2026. GitHub repository: `https://github.com`.
+> Okafor UA. *Glossina* tsetse thermal contraction, highland refugia expansion, and multi-model forecasting of Human African Trypanosomiasis across Sub-Saharan Africa (2000–2060). 2026. GitHub repository: (https://github.com/ugochinyereagatha-bot/PanAfrica-HAT-Glossina-Forecasting-2000-2060
+)
 
 ---
 
