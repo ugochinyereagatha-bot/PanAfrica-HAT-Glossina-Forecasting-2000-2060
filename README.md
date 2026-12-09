@@ -66,11 +66,8 @@ install.packages(c(
 Run the pipeline sequentially from the root directory:
 
 ```bash
-Rscript R/01_fetch_who_hat_and_nasapower.R
-Rscript R/02_compute_gtsi_and_bivariate_gam.R
-Rscript R/03_counterfactual_attribution.R
-Rscript R/04_forecast_benchmark_taylor.R
-Rscript R/05_cmip6_projections_priority_atlas.R
+Rscript PanAfrica_HAT_Complete_Pipeline.R
+
 ```
 
 ---
