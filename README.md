@@ -24,7 +24,7 @@ In this study, I:
 ```text
 PanAfrica-HAT-Glossina-Forecasting-2000-2060/
 ├── R/
-│   ├── 01_fetch_who_hat_and_nasapower.R       # WHO GHO (NTD_4, NTD_5) & NASA POWER extraction
+│   ├── 01_Rscript PanAfrica_HAT_Complete_Pipeline.R     # WHO GHO (NTD_4, NTD_5) & NASA POWER extraction
 │   ├── 02_compute_gtsi_and_bivariate_gam.R    # Mechanistic GTSI index & tensor-product GAM
 │   ├── 03_counterfactual_attribution.R        # Stationary-climate counterfactual GAM attribution
 │   ├── 04_forecast_benchmark_taylor.R         # 2017–2024 OOS validation & polar Taylor diagram
