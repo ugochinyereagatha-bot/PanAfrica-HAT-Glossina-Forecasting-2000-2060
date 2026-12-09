@@ -1,0 +1,25 @@
+"Scenario","Horizon","SubRegion","Proj_Cases_Yr","Averted_Sentinel_Yr","Savings_USD_k"
+"SSP1-2.6 (Low)","2021–2040","Central & Lake Chad",577.1,317.4,133.3
+"SSP1-2.6 (Low)","2021–2040","Southern Africa",118.5,65.2,27.4
+"SSP1-2.6 (Low)","2021–2040","East & Horn of Africa",29.6,16.3,6.8
+"SSP1-2.6 (Low)","2021–2040","West Africa",37.2,20.5,8.6
+"SSP2-4.5 (Intermediate)","2021–2040","Central & Lake Chad",558.6,307.2,129
+"SSP2-4.5 (Intermediate)","2021–2040","Southern Africa",121.9,67,28.2
+"SSP2-4.5 (Intermediate)","2021–2040","East & Horn of Africa",30.4,16.7,7
+"SSP2-4.5 (Intermediate)","2021–2040","West Africa",36,19.8,8.3
+"SSP5-8.5 (High)","2021–2040","Central & Lake Chad",534.1,293.8,123.4
+"SSP5-8.5 (High)","2021–2040","Southern Africa",126.3,69.5,29.2
+"SSP5-8.5 (High)","2021–2040","East & Horn of Africa",31.5,17.3,7.3
+"SSP5-8.5 (High)","2021–2040","West Africa",34.5,19,8
+"SSP1-2.6 (Low)","2041–2060","Central & Lake Chad",546.4,300.5,126.2
+"SSP1-2.6 (Low)","2041–2060","Southern Africa",124.1,68.3,28.7
+"SSP1-2.6 (Low)","2041–2060","East & Horn of Africa",31,17,7.2
+"SSP1-2.6 (Low)","2041–2060","West Africa",35.2,19.4,8.1
+"SSP2-4.5 (Intermediate)","2041–2060","Central & Lake Chad",503.4,276.9,116.3
+"SSP2-4.5 (Intermediate)","2041–2060","Southern Africa",131.9,72.5,30.5
+"SSP2-4.5 (Intermediate)","2041–2060","East & Horn of Africa",32.9,18.1,7.6
+"SSP2-4.5 (Intermediate)","2041–2060","West Africa",32.5,17.9,7.5
+"SSP5-8.5 (High)","2041–2060","Central & Lake Chad",454.3,249.9,104.9
+"SSP5-8.5 (High)","2041–2060","Southern Africa",140.9,77.5,32.5
+"SSP5-8.5 (High)","2041–2060","East & Horn of Africa",35.2,19.4,8.1
+"SSP5-8.5 (High)","2041–2060","West Africa",29.3,16.1,6.8
